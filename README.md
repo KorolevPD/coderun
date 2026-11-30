@@ -56,3 +56,4 @@
 | 50. | [Сумма в прямоугольнике](https://coderun.yandex.ru/problem/rectangle-sum) | [rectangle-sum.py](problems/rectangle-sum.py) |
 | 51. | [Скучная лекция](https://coderun.yandex.ru/problem/boring-lecture) | [boring-lecture.py](problems/boring-lecture.py) |
 | 52. | [Правильная скобочная последовательность](https://coderun.yandex.ru/problem/correct-bracket-sequence) | [correct-bracket-sequence.py](problems/correct-bracket-sequence.py) |
+| 53. | [Великое Лайнландское переселение](https://coderun.yandex.ru/problem/great-lineland-migration) | [great-lineland-migration.py](problems/great-lineland-migration.py) |
