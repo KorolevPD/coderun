@@ -58,3 +58,4 @@
 | 52. | [Правильная скобочная последовательность](https://coderun.yandex.ru/problem/correct-bracket-sequence) | [correct-bracket-sequence.py](problems/correct-bracket-sequence.py) |
 | 53. | [Великое Лайнландское переселение](https://coderun.yandex.ru/problem/great-lineland-migration) | [great-lineland-migration.py](problems/great-lineland-migration.py) |
 | 54. | [Очередь с защитой от ошибок](https://coderun.yandex.ru/problem/queue-with-error-protection) | [queue-with-error-protection.py](problems/queue-with-error-protection.py) |
+| 55. | [Игра в пьяницу](https://coderun.yandex.ru/problem/drunkard-game) | [drunkard-game.py](problems/drunkard-game.py) |
