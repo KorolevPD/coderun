@@ -59,3 +59,4 @@
 | 53. | [Великое Лайнландское переселение](https://coderun.yandex.ru/problem/great-lineland-migration) | [great-lineland-migration.py](problems/great-lineland-migration.py) |
 | 54. | [Очередь с защитой от ошибок](https://coderun.yandex.ru/problem/queue-with-error-protection) | [queue-with-error-protection.py](problems/queue-with-error-protection.py) |
 | 55. | [Игра в пьяницу](https://coderun.yandex.ru/problem/drunkard-game) | [drunkard-game.py](problems/drunkard-game.py) |
+| 56. | [Дек с защитой от ошибок](https://coderun.yandex.ru/problem/dec-with-error-protection) | [dec-with-error-protection.py](problems/dec-with-error-protection.py) |
