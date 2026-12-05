@@ -61,3 +61,4 @@
 | 55. | [Игра в пьяницу](https://coderun.yandex.ru/problem/drunkard-game) | [drunkard-game.py](problems/drunkard-game.py) |
 | 56. | [Дек с защитой от ошибок](https://coderun.yandex.ru/problem/dec-with-error-protection) | [dec-with-error-protection.py](problems/dec-with-error-protection.py) |
 | 57. | [Три единицы подряд](https://coderun.yandex.ru/problem/three-blocks-row) | [three-blocks-row.py](problems/three-blocks-row.py) |
+| 58. | [Кузнечик](https://coderun.yandex.ru/problem/grasshopper) | [grasshopper.py](problems/grasshopper.py) |
