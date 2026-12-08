@@ -64,3 +64,4 @@
 | 58. | [Кузнечик](https://coderun.yandex.ru/problem/grasshopper) | [grasshopper.py](problems/grasshopper.py) |
 | 59. | [Игра](https://coderun.yandex.ru/problem/game) | [game.py](problems/game.py) |
 | 60. | [Сумма различных](https://coderun.yandex.ru/problem/summ-of-the-various) | [summ-of-the-various.py](problems/summ-of-the-various.py) |
+| 61. | [Нормализация показателей](https://coderun.yandex.ru/problem/normalization-of-indicators) | [normalization-of-indicators.py](problems/normalization-of-indicators.py) |
