@@ -66,3 +66,4 @@
 | 60. | [Сумма различных](https://coderun.yandex.ru/problem/summ-of-the-various) | [summ-of-the-various.py](problems/summ-of-the-various.py) |
 | 61. | [Нормализация показателей](https://coderun.yandex.ru/problem/normalization-of-indicators) | [normalization-of-indicators.py](problems/normalization-of-indicators.py) |
 | 62. | [Восстановить матрицу](https://coderun.yandex.ru/problem/restore-the-matrix) | [restore-the-matrix.py](problems/restore-the-matrix.py) |
+| 63. | [Расширение транспортной системы](https://coderun.yandex.ru/problem/extend-transport-system) | [extend-transport-system.py](problems/extend-transport-system.py) |
