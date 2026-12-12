@@ -68,3 +68,4 @@
 | 62. | [Восстановить матрицу](https://coderun.yandex.ru/problem/restore-the-matrix) | [restore-the-matrix.py](problems/restore-the-matrix.py) |
 | 63. | [Расширение транспортной системы](https://coderun.yandex.ru/problem/extend-transport-system) | [extend-transport-system.py](problems/extend-transport-system.py) |
 | 64. | [Проблема цифрового кочевника Джо](https://coderun.yandex.ru/problem/the-problem-of-digital-nomad-joe) | [the-problem-of-digital-nomad-joe.py](problems/the-problem-of-digital-nomad-joe.py) |
+| 65. | [Поиск чисел в массиве с определённой суммой](https://coderun.yandex.ru/problem/search-for-numbers) | [search-for-numbers.py](problems/search-for-numbers.py) |
