@@ -69,3 +69,4 @@
 | 63. | [Расширение транспортной системы](https://coderun.yandex.ru/problem/extend-transport-system) | [extend-transport-system.py](problems/extend-transport-system.py) |
 | 64. | [Проблема цифрового кочевника Джо](https://coderun.yandex.ru/problem/the-problem-of-digital-nomad-joe) | [the-problem-of-digital-nomad-joe.py](problems/the-problem-of-digital-nomad-joe.py) |
 | 65. | [Поиск чисел в массиве с определённой суммой](https://coderun.yandex.ru/problem/search-for-numbers) | [search-for-numbers.py](problems/search-for-numbers.py) |
+| 66. | [Уникальные пользователи](https://coderun.yandex.ru/problem/unique-users) | [unique-users.py](problems/unique-users.py) |
