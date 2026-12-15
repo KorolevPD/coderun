@@ -71,3 +71,4 @@
 | 65. | [Поиск чисел в массиве с определённой суммой](https://coderun.yandex.ru/problem/search-for-numbers) | [search-for-numbers.py](problems/search-for-numbers.py) |
 | 66. | [Уникальные пользователи](https://coderun.yandex.ru/problem/unique-users) | [unique-users.py](problems/unique-users.py) |
 | 67. | [Архивирование](https://coderun.yandex.ru/problem/lzw-mob) | [lzw-mob.py](problems/lzw-mob.py) |
+| 68. | [Граф подстрок](https://coderun.yandex.ru/problem/substring-graph) | [substring-graph.py](problems/substring-graph.py) |
