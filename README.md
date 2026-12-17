@@ -73,3 +73,4 @@
 | 67. | [Архивирование](https://coderun.yandex.ru/problem/lzw-mob) | [lzw-mob.py](problems/lzw-mob.py) |
 | 68. | [Граф подстрок](https://coderun.yandex.ru/problem/substring-graph) | [substring-graph.py](problems/substring-graph.py) |
 | 69. | [День недели](https://coderun.yandex.ru/problem/dayofweek-ya-intern) | [dayofweek-ya-intern.py](problems/dayofweek-ya-intern.py) |
+| 70. | [Много стульев](https://coderun.yandex.ru/problem/trading-ya-intern) | [trading-ya-intern.py](problems/trading-ya-intern.py) |
